@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Quiz Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="animated-background">
+    <span class="floating-item">?</span>
+    <span class="floating-item">✦</span>
+    <span class="floating-item">📚</span>
+    <span class="floating-item">💡</span>
+    <span class="floating-item">?</span>
+    <span class="floating-item">✧</span>
+    <span class="floating-item">📝</span>
+    <span class="floating-item">⭐</span>
+    <span class="floating-item">?</span>
+    <span class="floating-item">📖</span>
+    <span class="floating-item">✦</span>
+    <span class="floating-item">💡</span>
+</div>
+<h1 class="quiz-title">✦ QUIZMASTER ✦</h1>
+    <div class="quiz-container">
+
+        <!-- LOGIN PAGE -->
+        <div id="login">
+            <h1>Interactive Quiz</h1>
+            <p class="subtitle">Login to start your quiz!</p>
+
+            <input type="text" id="username" placeholder="Enter your name">
+
+            <input type="email" id="email" placeholder="Enter your email">
+
+            <button id="loginBtn">Login & Start Quiz</button>
+        </div>
+
+        <!-- QUIZ PAGE -->
+        <div id="quiz" class="hidden">
+            <h1>Interactive Quiz</h1>
+
+            <p id="welcome"></p>
+
+            <div class="progress-container">
+                <p id="progress">Question 1 of 15</p>
+
+                <div class="progress-bar">
+                    <div id="progressFill"></div>
+                </div>
+            </div>
+
+            <h2 id="question"></h2>
+
+            <div id="options"></div>
+
+            <button id="nextBtn">Next</button>
+        </div>
+
+        <!-- RESULT PAGE -->
+        <div id="result" class="hidden">
+            <h1>Quiz Completed!</h1>
+
+            <h2 id="score"></h2>
+
+            <p id="message"></p>
+
+            <button id="restartBtn">Restart Quiz</button>
+
+            <button id="logoutBtn">Logout</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
